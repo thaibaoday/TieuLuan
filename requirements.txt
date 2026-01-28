@@ -1,0 +1,9 @@
+opencv-python
+ultralytics
+deepface
+PyQt5
+numpy
+pillow
+sqlalchemy
+requests
+tensorflow==2.10.1

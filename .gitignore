@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+.vscode/
+
+# Thư mục phát sinh từ code của bạn
+voice_cache/
+intrusion_images/
+manual_captures/
+*.avi
+*.mp4
